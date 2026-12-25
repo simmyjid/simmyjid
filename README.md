@@ -35,23 +35,9 @@ I build modern, scalable web applications by bridging clean, performant frontend
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-> Badge style inspiration and ready-to-copy snippets via [Shields.io](https://shields.io) and these badge collections[reference:3][reference:4].
-
 ---
 
-## 📌 Featured Projects
-
-> Replace the placeholders below with your best repositories. Focus on *impact*, not just a list of names[reference:5].
-
-- **[Project Name 1](https://github.com/simmyjid/project-1)** — *One-line problem statement.* Built with Next.js + Django. Result: reduced load time by X% or onboarded Y users.
-- **[Project Name 2](https://github.com/simmyjid/project-2)** — *One-line problem statement.* A C# / .NET service that handles Z requests/day.
-- **[Project Name 3](https://github.com/simmyjid/project-3)** — *Open-source utility or API wrapper.* Used by N developers.
-
----
-
-## 📊 GitHub Stats (Optional)
-
-*These widgets are optional. If you prefer a minimal profile, remove this block. They are useful for a quick overview, but avoid letting them dominate your README[reference:6].*
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=simmyjid&show_icons=true&theme=radical&hide=issues" alt="Simmy's GitHub stats" height="160" />
@@ -60,11 +46,9 @@ I build modern, scalable web applications by bridging clean, performant frontend
 
 ---
 
-## 🤝 Connect with Me
+## 📬 Contact
 
-- 💼 LinkedIn: [linkedin.com/in/simmyjid](https://linkedin.com/in/simmyjid)
-- 🌐 Portfolio / Blog: [yourwebsite.dev](https://yourwebsite.dev)
-- 📧 Email: `simmyjid@example.com` *(update with your real email)*
+- 📧 Email: `simmyjid@gmail.com`
 
 ---
 
